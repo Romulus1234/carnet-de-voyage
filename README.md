@@ -8,3 +8,6 @@ Petit projet HTML/CSS qui présente quelques destinations du Bénin.
 
 ## Auteur
 Romulus
+
+## Installation
+Ici il s'agit juste d'ouvrire le fichier index.html dans le navigateur
