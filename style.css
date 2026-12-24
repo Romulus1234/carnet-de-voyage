@@ -6,4 +6,7 @@ body {
   background: #f4f4f4;
   color: #222;
 }
-h1 { color: #176b70; }
+h1 {
+    color: #176b70;
+    text-decoration: italic;
+}
